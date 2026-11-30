@@ -1,5 +1,7 @@
 # binance-trading-bot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689183.svg)](https://doi.org/10.5281/zenodo.24689183) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Research and a paper-trading bot for simple, rule-based crypto strategies on Binance (BTC/USDT, ETH/USDT).
 
 > **Disclaimer: not financial advice.** This is experimental research code. Backtests are hypothetical and past performance does not predict future results. The bot is wired to the Binance **Spot Testnet** only (fake money). Trading real funds can lose all capital.
